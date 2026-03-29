@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="da">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Cowgirl Camp – Prototype</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <main class="layout">
+    <section class="panel hud">
+      <h1>Cowgirl Camp (Prototype)</h1>
+      <p>Du starter med: <strong>Hest, lasso og økse</strong>.</p>
+      <div id="stats"></div>
+      <div class="actions">
+        <button id="buildCampfire">Byg bål (10 træ, 4 sten)</button>
+        <button id="buildHouse">Byg hus (20 træ, 12 sten)</button>
+        <button id="buildStable">Byg stald (30 træ, 20 sten)</button>
+        <button id="upgradeHorse">Opgrader hest (kræver stald)</button>
+      </div>
+      <ul class="legend">
+        <li><kbd>WASD / Piletaster</kbd>: Bevægelse</li>
+        <li><kbd>E</kbd>: Hug/farm nærmeste træ eller sten</li>
+        <li><kbd>L</kbd>: Fang nærmeste dyr med lasso</li>
+      </ul>
+      <p id="message" aria-live="polite"></p>
+    </section>
+    <section class="panel game-wrap">
+      <canvas id="game" width="900" height="560"></canvas>
+    </section>
+  </main>
+
+  <script src="game.js"></script>
+</body>
+</html>
